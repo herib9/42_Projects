@@ -1,24 +1,26 @@
 #pragma once
-#include <exception>
 #include <iostream>
+#include <string>
+#include <exception>
+
 
 class	Bureaucrat
 {
 	private:
-		std::string const name;
-		int grade;
+		const std::string _name;
+		int _grade;
 
 	public:
 		Bureaucrat();
-		Bureaucrat(std::string const name, int grade);
-		Bureaucrat(Bureaucrat& original);
+		Bureaucrat(const Bureaucrat& original);
+		Bureaucrat& operator=(const Bureaucrat &other);
+		Bureaucrat(const std::string name, int grade);
 		~Bureaucrat();
-		Bureaucrat& operator = (const Bureaucrat &other);
 
-		std::string getName() const;
+		const std::string getName() const;
 		int		getGrade() const;
-		void	increment();
-		void	decrement();
+		void	incrementGrade();
+		void	decrementGrade();
 		class	GradeTooHighException: public std::exception{
 			public:
 				const char *what() const throw();
@@ -29,5 +31,4 @@ class	Bureaucrat
 		};
 };
 
-std::ostream& operator << (std::ostream& out, const Bureaucrat& b);
-
+std::ostream& operator<<(std::ostream& out, const Bureaucrat& b);
