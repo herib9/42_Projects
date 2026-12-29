@@ -4,7 +4,7 @@
 #include <exception>
 
 
-class	Form;
+class	AForm;
 
 class	Bureaucrat
 {
@@ -33,7 +33,7 @@ class	Bureaucrat
 				const char *what() const throw();
 		};
 
-		void	signForm(Form& f);
+		void	signForm(AForm& f);
 };
 
 std::ostream& operator<<(std::ostream& out, const Bureaucrat& b);

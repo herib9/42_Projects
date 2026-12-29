@@ -1,5 +1,5 @@
 #include "Bureaucrat.hpp"
-#include "Form.hpp"
+#include "AForm.hpp"
 
 Bureaucrat::Bureaucrat(): _name("noName"), _grade(150){}
 
@@ -54,7 +54,7 @@ std::ostream& operator<<(std::ostream& out, const Bureaucrat& b){
 	return(out);
 }
 
-void Bureaucrat::signForm(Form& f){
+void Bureaucrat::signForm(AForm& f){
 	try{
 		f.beSigned(*this);
 		std::cout << this->_name << " signed " << f.getName() << std::endl;
