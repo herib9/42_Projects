@@ -8,8 +8,8 @@ class PresidentialPardonForm : public AForm{
 
 	public:
 		PresidentialPardonForm();
-		PresidentialPardonForm(const PresidentialPardonForm& original);
-		PresidentialPardonForm& operator=(const PresidentialPardonForm &other);
+		PresidentialPardonForm(const PresidentialPardonForm& copy);
+		PresidentialPardonForm& operator=(const PresidentialPardonForm &asigcopy);
 		PresidentialPardonForm(const std::string target);
 		~PresidentialPardonForm();
 

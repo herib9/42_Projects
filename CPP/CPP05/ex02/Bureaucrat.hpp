@@ -14,8 +14,8 @@ class	Bureaucrat
 
 	public:
 		Bureaucrat();
-		Bureaucrat(const Bureaucrat& original);
-		Bureaucrat& operator=(const Bureaucrat &other);
+		Bureaucrat(const Bureaucrat& copy);
+		Bureaucrat& operator=(const Bureaucrat &asigcopy);
 		Bureaucrat(const std::string name, int grade);
 		~Bureaucrat();
 

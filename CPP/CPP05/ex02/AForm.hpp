@@ -16,8 +16,8 @@ class	AForm
 
 	public:
 		AForm();
-		AForm(const AForm& original);
-		AForm& operator=(const AForm &other);
+		AForm(const AForm& copy);
+		AForm& operator=(const AForm &asigcopy);
 		AForm(const std::string name, const int gradeToSign, const int gradeToExec);
 		virtual ~AForm();
 

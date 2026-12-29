@@ -4,11 +4,11 @@
 
 AForm::AForm(): _name("noForm"), _signed(false), _gradeToSign(150), _gradeToExec(150){}
 
-AForm::AForm(const AForm& original): _name(original._name), _signed(original._signed), _gradeToSign(original._gradeToSign), _gradeToExec(original._gradeToExec){}
+AForm::AForm(const AForm& copy): _name(copy._name), _signed(copy._signed), _gradeToSign(copy._gradeToSign), _gradeToExec(copy._gradeToExec){}
 
-AForm &AForm::operator=(const AForm &other){
-	if(this != &other)
-		this->_signed = other._signed;
+AForm &AForm::operator=(const AForm &asigcopy){
+	if(this != &asigcopy)
+		this->_signed = asigcopy._signed;
 	return *this;
 }
 

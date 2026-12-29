@@ -14,8 +14,8 @@ class	Form
 
 	public:
 		Form();
-		Form(const Form& original);
-		Form& operator=(const Form &other);
+		Form(const Form& copy);
+		Form& operator=(const Form &asigcopy);
 		Form(const std::string name, const int gradeToSign, const int gradeToExec);
 		~Form();
 

@@ -3,12 +3,12 @@
 
 Bureaucrat::Bureaucrat(): _name("noName"), _grade(150){}
 
-Bureaucrat::Bureaucrat(const Bureaucrat& original): _name(original._name), _grade(original._grade){}
+Bureaucrat::Bureaucrat(const Bureaucrat& copy): _name(copy._name), _grade(copy._grade){}
 
-Bureaucrat &Bureaucrat::operator=(const Bureaucrat &other){
+Bureaucrat &Bureaucrat::operator=(const Bureaucrat &asigcopy){
 	std::cout << "BUREAUCRAT assignment operator called" << std::endl;
-	if(this != &other)
-		this->_grade = other._grade;
+	if(this != &asigcopy)
+		this->_grade = asigcopy._grade;
 	return *this;
 }
 
