@@ -34,6 +34,7 @@ class	Bureaucrat
 		};
 
 		void	signForm(AForm& f);
+		void	executeForm(AForm const& f) const;
 };
 
 std::ostream& operator<<(std::ostream& out, const Bureaucrat& b);

@@ -6,7 +6,7 @@ RED		= \033[38;5;196m
 RESET	= \033[0m
 
 
-NAME	= Form
+NAME	= AForm
 CC		= c++
 CFLAGS	= -Wall -Wextra -Werror -std=c++98
 RM		= rm -f
@@ -17,7 +17,7 @@ SRCS =	main.cpp \
 		Bureaucrat.cpp \
 		AForm.cpp \
 		PresidentialPardonForm.cpp \
-			RobotomyRequestForm.cpp \
+		RobotomyRequestForm.cpp \
 		ShrubberyCreationForm.cpp
 
 OBJS = $(addprefix $(OBJ_DIR), $(SRCS:.cpp=.o))

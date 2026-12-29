@@ -2,9 +2,9 @@
 #include "Bureaucrat.hpp"
 
 
-AForm::AForm(): _name("noForm"), _signed(false), _gradeToSign(150), _gradeToExec(150){}
+AForm::AForm(): _name("noForm"), _signed(false), _gradeToSign(150), _gradeToExec(150) {}
 
-AForm::AForm(const AForm& copy): _name(copy._name), _signed(copy._signed), _gradeToSign(copy._gradeToSign), _gradeToExec(copy._gradeToExec){}
+AForm::AForm(const AForm& copy): _name(copy._name), _signed(copy._signed), _gradeToSign(copy._gradeToSign), _gradeToExec(copy._gradeToExec) {}
 
 AForm &AForm::operator=(const AForm &asigcopy){
 	if(this != &asigcopy)
@@ -64,9 +64,9 @@ const char *AForm::FormNotSignedException::what() const throw(){
 }
 
 std::ostream& operator<<(std::ostream& out, const AForm& f){
-	out << "Form " << f.getName();
-	out << ", signed: " << f.getSigned();
-	out << ", grade to sign: " << f.getGradeToSign();
-	out << ", grade to execute: " << f.getGradeToExec();
+	out << "Form (formulario) " << f.getName();
+	out << ", signed (firmado): " << f.getSigned();
+	out << ", grade to sign (grado para firmar): " << f.getGradeToSign();
+	out << ", grade to execute (grado para ejecutar): " << f.getGradeToExec();
 	return (out);
 }
