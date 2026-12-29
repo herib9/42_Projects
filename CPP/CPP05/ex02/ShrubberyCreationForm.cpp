@@ -19,5 +19,14 @@ ShrubberyCreationForm::ShrubberyCreationForm(const std::string target): AForm("S
 ShrubberyCreationForm::~ShrubberyCreationForm() {}
 
 void ShrubberyCreationForm::executeAction() const{
-
+	std::string archivo = _target + "_shrubbery";
+	std::ofstream file(archivo.c_str());
+	file << "Shrubbery" << std::endl;
+	file << "    *           *" << std::endl;
+	file << "   ***         ***" << std::endl;
+	file << "  *****       *****" << std::endl;
+	file << " *******     *******" << std::endl;
+	file << "    |           |" << std::endl;
+	file << "    |           |" << std::endl;
+	file.close();
 }
