@@ -52,9 +52,9 @@ const char *Form::GradeTooLowException::what() const throw(){
 }
 
 std::ostream& operator<<(std::ostream& out, const Form& f){
-	out << "Form " << f.getName();
-	out << ", signed: " << f.getSigned();
-	out << ", grade to sign: " << f.getGradeToSign();
-	out << ", grade to execute: " << f.getGradeToExec();
+	out << "Form (formulario) " << f.getName();
+	out << ", signed (firmado): " << f.getSigned();
+	out << ", grade to sign (grado para firmar): " << f.getGradeToSign();
+	out << ", grade to execute (grado para ejecutar): " << f.getGradeToExec();
 	return (out);
 }
