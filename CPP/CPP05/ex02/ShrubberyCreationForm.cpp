@@ -21,12 +21,12 @@ ShrubberyCreationForm::~ShrubberyCreationForm() {}
 void ShrubberyCreationForm::executeAction() const{
 	std::string archivo = _target + "_shrubbery";
 	std::ofstream file(archivo.c_str());
-	file << "Shrubbery" << std::endl;
-	file << "    *           *" << std::endl;
-	file << "   ***         ***" << std::endl;
-	file << "  *****       *****" << std::endl;
-	file << " *******     *******" << std::endl;
-	file << "    |           |" << std::endl;
-	file << "    |           |" << std::endl;
+	file << "Shrubbery\n";
+	file << "    *           *\n";
+	file << "   ***         ***\n";
+	file << "  *****       *****\n";
+	file << " *******     *******\n";
+	file << "   | |         | |\n";
+	file << "   | |         | |\n";
 	file.close();
 }
